@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Result | S.R.V. Tuition Classes</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f7fc;
+}
+
+.header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.header h2{
+    margin:0 0 5px;
+}
+
+.header p{
+    margin:0;
+}
+
+.container{
+    max-width:800px;
+    margin:20px auto;
+    padding:15px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 2px 12px rgba(0,0,0,.15);
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    padding:13px;
+    border:1px solid #ccc;
+    border-radius:7px;
+    font-size:16px;
+}
+
+.search-btn{
+    width:100%;
+    padding:13px;
+    margin-top:10px;
+    border:0;
+    border-radius:7px;
+    background:#0d6efd;
+    color:white;
+    font-size:16px;
+}
+
+.result-box{
+    display:none;
+}
+
+.student-header{
+    text-align:center;
+    padding-bottom:15px;
+    border-bottom:1px solid #ddd;
+}
+
+.student-header h2{
+    margin:5px 0;
+}
+
+.student-header p{
+    margin:5px 0;
+    color:#666;
+}
+
+.table{
+    margin-top:20px;
+}
+
+.table-head,
+.subject-row{
+    display:grid;
+    grid-template-columns:1fr 120px 120px;
+    gap:10px;
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+.table-head{
+    background:#0d6efd;
+    color:white;
+    font-weight:bold;
+    border-radius:6px 6px 0 0;
+}
+
+.subject-row span:nth-child(2),
+.subject-row span:nth-child(3),
+.table-head span:nth-child(2),
+.table-head span:nth-child(3){
+    text-align:center;
+}
+
+.summary{
+    margin-top:20px;
+    background:#f8f9fa;
+    padding:15px;
+    border-radius:8px;
+}
+
+.summary div{
+    padding:8px 0;
+    border-bottom:1px solid #ddd;
+}
+
+.summary div:last-child{
+    border-bottom:none;
+}
+
+.back{
+    width:100%;
+    padding:13px;
+    border:0;
+    border-radius:7px;
+    background:#6c757d;
+    color:white;
+    font-size:16px;
+}
+
+#msg{
+    text-align:center;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+@media(max-width:600px){
+
+    .table-head,
+    .subject-row{
+        grid-template-columns:1fr 80px 80px;
+        font-size:14px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="header">
+
+<h2>📊 My Result</h2>
+
+<p>S.R.V. Tuition Classes</p>
+
+</div>
+
+
+<div class="container">
+
+
+<!-- Search -->
+
+<div class="card">
+
+<h3>🔍 Check Your Result</h3>
+
+<input
+type="text"
+id="enrollment"
+placeholder="Enter Enrollment Number"
+>
+
+<button
+class="search-btn"
+id="searchResult"
+>
+🔍 View Result
+</button>
+
+</div>
+
+
+<p id="msg"></p>
+
+
+<!-- Result -->
+
+<div
+class="card result-box"
+id="resultBox"
+>
+
+
+<div class="student-header">
+
+<h2 id="studentName">-</h2>
+
+<p>
+Class:
+<span id="studentClass">-</span>
+</p>
+
+</div>
+
+
+<!-- Subjects -->
+
+<div class="table">
+
+<div class="table-head">
+
+<span>Subject</span>
+
+<span>Obtained</span>
+
+<span>Max Marks</span>
+
+</div>
+
+
+<div id="subjects">
+
+<!-- Subjects will appear here -->
+
+</div>
+
+</div>
+
+
+<!-- Summary -->
+
+<div class="summary">
+
+<div>
+<strong>Total Marks:</strong>
+
+<span id="totalObtained">0</span>
+ /
+<span id="totalMax">0</span>
+
+</div>
+
+
+<div>
+<strong>Percentage:</strong>
+
+<span id="percentage">0%</span>
+
+</div>
+
+
+<div>
+<strong>Grade:</strong>
+
+<span id="grade">-</span>
+
+</div>
+
+
+<div>
+<strong>Result:</strong>
+
+<span id="result">-</span>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<button
+class="back"
+onclick="window.location='index.html'"
+>
+⬅ Back to Home
+</button>
+
+
+</div>
+
+
+<script
+type="module"
+src="my-result.js">
+</script>
+
+
+</body>
+
+</html>
